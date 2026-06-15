@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<request action="DELETE">
+  <client><num>30000</num><nom></nom><adresse></adresse><solde>0.0</solde></client>
+</request>
